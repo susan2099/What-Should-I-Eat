@@ -1,0 +1,5728 @@
+{
+  "prefsBySession": {
+    "c0913b1b-6f81-466a-81e7-7cd595154145": {
+      "Hot": 6,
+      "Light": 6,
+      "Healthy-ish": 6,
+      "Fast": 6,
+      "Fresh": 6,
+      "Comfort": -1.199999999999999,
+      "Savory": 6,
+      "Medium": 2.4000000000000004,
+      "Unhealthy": -0.7999999999999993,
+      "Spicy": -0.4999999999999996,
+      "Cold": 3.599999999999997,
+      "Sweet": 0.7000000000000002,
+      "Heavy": 0.6000000000000001,
+      "Crunchy": -0.3
+    }
+  },
+  "history": [
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769478622344
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769478622354
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769478622366
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769478622404
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769478622422
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769478622433
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769478622459
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769478622468
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769478622477
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769478622486
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769478646639
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769478663920
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769478663931
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769478663940
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769478663950
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769478663958
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769478668450
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769478669545
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "skip",
+      "ts": 1769478670237
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769478671684
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769478671694
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769478671705
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769478671712
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769478671719
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769478673150
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769478673164
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769478673175
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769478673185
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769478673195
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769478674744
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769478674755
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769478674763
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769478674772
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769478674779
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769478677330
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769478677338
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769478677345
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769478677353
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769478677359
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "skip",
+      "ts": 1769478712393
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "skip",
+      "ts": 1769478713844
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "like",
+      "ts": 1769478717463
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "like",
+      "ts": 1769478719679
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "skip",
+      "ts": 1769478720614
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "skip",
+      "ts": 1769478721072
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "skip",
+      "ts": 1769478721974
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769478724493
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769478724502
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769478724512
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769478724520
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769478724530
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769478727061
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "like",
+      "ts": 1769478728029
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "like",
+      "ts": 1769478731655
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "skip",
+      "ts": 1769478733256
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769478735117
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769478735127
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769478735135
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769478735146
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769478735156
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769478739120
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "like",
+      "ts": 1769478740218
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769478747493
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769478747502
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769478747511
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769478787769
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769478787780
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769478787788
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769478787797
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769478787811
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769478789267
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769478792964
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769478792972
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769478792980
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769478792989
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769478792997
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769478794545
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "skip",
+      "ts": 1769478809637
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "skip",
+      "ts": 1769478818507
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "like",
+      "ts": 1769478819970
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "like",
+      "ts": 1769478823933
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769479030467
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769479030476
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769479030485
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769479030498
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769479030508
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769479030534
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769479030543
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769479030552
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769479030560
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769479030569
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769479035241
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "like",
+      "ts": 1769479038737
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "skip",
+      "ts": 1769479039920
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769479041777
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769479043107
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "skip",
+      "ts": 1769479044349
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769479048019
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-u31pxZqQbajByULMCF6bEQ",
+      "type": "view",
+      "ts": 1769479048030
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769479048040
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--h1okTHLjqeKn-L7Tur3GA",
+      "type": "view",
+      "ts": 1769479048054
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-QzJxZ67PVrqy6Z_5gKfxyw",
+      "type": "view",
+      "ts": 1769479048067
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "like",
+      "ts": 1769479050102
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-u31pxZqQbajByULMCF6bEQ",
+      "type": "like",
+      "ts": 1769479052898
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "click",
+      "ts": 1769479057806
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769479244845
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769479244856
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769479244867
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769479244876
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769479244887
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769479248532
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769479249926
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "skip",
+      "ts": 1769479251084
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769479253106
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769479253724
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "skip",
+      "ts": 1769479254888
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769479256510
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769479256520
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769479256529
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769479256539
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769479256547
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769479257607
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769479258632
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "skip",
+      "ts": 1769479261234
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769479263764
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769479264719
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769479265269
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "skip",
+      "ts": 1769479265701
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769479269695
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769479269708
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769479269716
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769479269726
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769479269736
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769479922273
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769479922288
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769479922297
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769479922307
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769479922316
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769479922348
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769479922365
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769479922380
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769479922401
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769479922416
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769479925256
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "like",
+      "ts": 1769479926608
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769479929578
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769479933641
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769479933650
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769479933658
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769479933668
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769479933677
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769479935071
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769479935707
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769479936366
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "like",
+      "ts": 1769479937645
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "like",
+      "ts": 1769479938975
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "like",
+      "ts": 1769479939845
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "like",
+      "ts": 1769479940562
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769479942011
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769479942022
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769479942031
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769479942041
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769479942053
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "skip",
+      "ts": 1769479943318
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769479945004
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769479945011
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-u31pxZqQbajByULMCF6bEQ",
+      "type": "view",
+      "ts": 1769479945019
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "view",
+      "ts": 1769479945031
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "view",
+      "ts": 1769479945041
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-BEkE_VxaTdsOKboxw708Bg",
+      "type": "skip",
+      "ts": 1769479946330
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769480201225
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769480201235
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769480201245
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769480201277
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769480201289
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769480201311
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769480201342
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769480201367
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769480201378
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769480201390
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769480201984
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769480201991
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-u31pxZqQbajByULMCF6bEQ",
+      "type": "view",
+      "ts": 1769480201999
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "view",
+      "ts": 1769480202008
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "view",
+      "ts": 1769480202022
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769480202055
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-u31pxZqQbajByULMCF6bEQ",
+      "type": "view",
+      "ts": 1769480202063
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769480202073
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "view",
+      "ts": 1769480202082
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "view",
+      "ts": 1769480202090
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pm1SGfjnSDIDw-1W1XbCSQ",
+      "type": "skip",
+      "ts": 1769480204553
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_2OXzcN2j108hfsNGpXxtQ",
+      "type": "like",
+      "ts": 1769480205519
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-BEkE_VxaTdsOKboxw708Bg",
+      "type": "skip",
+      "ts": 1769480206335
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769480207377
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769480207389
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769480207398
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769480207416
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769480207428
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "skip",
+      "ts": 1769480208628
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "like",
+      "ts": 1769480211403
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "like",
+      "ts": 1769480212560
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "skip",
+      "ts": 1769480213170
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "skip",
+      "ts": 1769480214058
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769480215094
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769480215107
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769480215118
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-ramen",
+      "type": "view",
+      "ts": 1769480215127
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-grilled-cheese",
+      "type": "view",
+      "ts": 1769480215138
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769480259155
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769480259164
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-u31pxZqQbajByULMCF6bEQ",
+      "type": "view",
+      "ts": 1769480259178
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--h1okTHLjqeKn-L7Tur3GA",
+      "type": "view",
+      "ts": 1769480259195
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769480259211
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769480259240
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-u31pxZqQbajByULMCF6bEQ",
+      "type": "view",
+      "ts": 1769480259249
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769480259260
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--h1okTHLjqeKn-L7Tur3GA",
+      "type": "view",
+      "ts": 1769480259268
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-QzJxZ67PVrqy6Z_5gKfxyw",
+      "type": "view",
+      "ts": 1769480259278
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769480259331
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-u31pxZqQbajByULMCF6bEQ",
+      "type": "view",
+      "ts": 1769480259340
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769480259347
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--h1okTHLjqeKn-L7Tur3GA",
+      "type": "view",
+      "ts": 1769480259357
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769480259369
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-rvQ1dbL0UOKmcQyMEgvO0g",
+      "type": "skip",
+      "ts": 1769480266122
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jhA6AtQuXJT_dJPb7QGGxQ",
+      "type": "skip",
+      "ts": 1769480268082
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Z71v1muq76Mb3gfbYPMr8w",
+      "type": "skip",
+      "ts": 1769480269083
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "click",
+      "ts": 1769480272689
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "like",
+      "ts": 1769480282665
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769480311919
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769480311940
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "view",
+      "ts": 1769480311962
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-u31pxZqQbajByULMCF6bEQ",
+      "type": "view",
+      "ts": 1769480311974
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "view",
+      "ts": 1769480311991
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "skip",
+      "ts": 1769480314215
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "skip",
+      "ts": 1769480316938
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769480321252
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769480321264
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-cybxI1uM7PuX4feTlbwX1Q",
+      "type": "view",
+      "ts": 1769480321274
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-u31pxZqQbajByULMCF6bEQ",
+      "type": "view",
+      "ts": 1769480321283
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "view",
+      "ts": 1769480321294
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "skip",
+      "ts": 1769480324063
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_T9fl1NkIDGcbJbag9w2Gg",
+      "type": "skip",
+      "ts": 1769480325540
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "skip",
+      "ts": 1769480326887
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "skip",
+      "ts": 1769480327839
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-u31pxZqQbajByULMCF6bEQ",
+      "type": "skip",
+      "ts": 1769480328771
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769480334711
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-cybxI1uM7PuX4feTlbwX1Q",
+      "type": "skip",
+      "ts": 1769480336382
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769480354194
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-cybxI1uM7PuX4feTlbwX1Q",
+      "type": "view",
+      "ts": 1769480354207
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769480354217
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "view",
+      "ts": 1769480354238
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "view",
+      "ts": 1769480354247
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_T9fl1NkIDGcbJbag9w2Gg",
+      "type": "skip",
+      "ts": 1769480355217
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "like",
+      "ts": 1769480356184
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "like",
+      "ts": 1769480358121
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "skip",
+      "ts": 1769480359428
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769480363926
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-cybxI1uM7PuX4feTlbwX1Q",
+      "type": "skip",
+      "ts": 1769480366089
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "like",
+      "ts": 1769480366893
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769480370041
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769480370052
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-cybxI1uM7PuX4feTlbwX1Q",
+      "type": "view",
+      "ts": 1769480370061
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "view",
+      "ts": 1769480370070
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_T9fl1NkIDGcbJbag9w2Gg",
+      "type": "view",
+      "ts": 1769480370077
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769480546675
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769480546687
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769480546700
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "skip",
+      "ts": 1769480553846
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "skip",
+      "ts": 1769480554363
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769480554753
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769480555996
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769480556005
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769480556016
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "skip",
+      "ts": 1769480556872
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "like",
+      "ts": 1769480557261
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769480557899
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769480558934
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769480558942
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769480558950
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "skip",
+      "ts": 1769480559876
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "skip",
+      "ts": 1769480560351
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769480572818
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "view",
+      "ts": 1769480572828
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769480572836
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-greek-yogurt",
+      "type": "view",
+      "ts": 1769485367781
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769485367792
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-smoothie-bowl",
+      "type": "view",
+      "ts": 1769485367804
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-caprese-salad",
+      "type": "view",
+      "ts": 1769485367820
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769485367860
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-smoothie-bowl",
+      "type": "view",
+      "ts": 1769485367877
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-greek-yogurt",
+      "type": "view",
+      "ts": 1769485367891
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769485367902
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-caprese-salad",
+      "type": "view",
+      "ts": 1769485367926
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769485367939
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485368806
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485368814
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485368823
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485368838
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "view",
+      "ts": 1769485368855
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485368893
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485368904
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485368913
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "view",
+      "ts": 1769485368923
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485368943
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485374372
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485374380
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485374391
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485374400
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "view",
+      "ts": 1769485374416
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pXUQKZkeMH5N85INDewyOQ",
+      "type": "skip",
+      "ts": 1769485377309
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-aHRVwzJwarr7joiTF0eQ1g",
+      "type": "like",
+      "ts": 1769485378541
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-liKuAEMnapR0NDXIzo1Pig",
+      "type": "skip",
+      "ts": 1769485379760
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-smoothie-bowl",
+      "type": "view",
+      "ts": 1769485380393
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-greek-yogurt",
+      "type": "view",
+      "ts": 1769485380402
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-caprese-salad",
+      "type": "view",
+      "ts": 1769485380417
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769485380431
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769485380440
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-quesadilla",
+      "type": "skip",
+      "ts": 1769485382612
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-smoothie-bowl",
+      "type": "view",
+      "ts": 1769485391866
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-greek-yogurt",
+      "type": "view",
+      "ts": 1769485391877
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-caprese-salad",
+      "type": "view",
+      "ts": 1769485391887
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769485391898
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-poke-bowl",
+      "type": "view",
+      "ts": 1769485391910
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-shakshuka",
+      "type": "like",
+      "ts": 1769485395641
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-bibimbap",
+      "type": "like",
+      "ts": 1769485398528
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-smoothie-bowl",
+      "type": "view",
+      "ts": 1769485401858
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-greek-yogurt",
+      "type": "view",
+      "ts": 1769485401869
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769485401882
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-caprese-salad",
+      "type": "view",
+      "ts": 1769485401892
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-poke-bowl",
+      "type": "view",
+      "ts": 1769485401901
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-tacos",
+      "type": "like",
+      "ts": 1769485403470
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-burrito-bowl",
+      "type": "skip",
+      "ts": 1769485404169
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "skip",
+      "ts": 1769485404999
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "skip",
+      "ts": 1769485405561
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "skip",
+      "ts": 1769485406126
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-poke-bowl",
+      "type": "like",
+      "ts": 1769485413932
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-caprese-salad",
+      "type": "skip",
+      "ts": 1769485419596
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "like",
+      "ts": 1769485422162
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-greek-yogurt",
+      "type": "skip",
+      "ts": 1769485424872
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-smoothie-bowl",
+      "type": "like",
+      "ts": 1769485436686
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-breakfast-burrito",
+      "type": "view",
+      "ts": 1769485441375
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-fried-rice",
+      "type": "view",
+      "ts": 1769485441387
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pizza-bagels",
+      "type": "view",
+      "ts": 1769485441399
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-curry",
+      "type": "view",
+      "ts": 1769485441409
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-mac-cheese",
+      "type": "view",
+      "ts": 1769485441419
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485443808
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485443814
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485443827
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485443839
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "view",
+      "ts": 1769485443860
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485443911
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485443921
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485443930
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485443939
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "view",
+      "ts": 1769485443950
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485443979
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485443986
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485443994
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485444004
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "view",
+      "ts": 1769485444016
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_2OXzcN2j108hfsNGpXxtQ",
+      "type": "skip",
+      "ts": 1769485448790
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-lo3xfeDBwjxo075pz-bCpA",
+      "type": "skip",
+      "ts": 1769485453142
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pm1SGfjnSDIDw-1W1XbCSQ",
+      "type": "like",
+      "ts": 1769485458714
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fTPlPWt9G1Duk0jTCQ499A",
+      "type": "skip",
+      "ts": 1769485460574
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jhA6AtQuXJT_dJPb7QGGxQ",
+      "type": "skip",
+      "ts": 1769485462456
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "like",
+      "ts": 1769485463823
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "like",
+      "ts": 1769485464936
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "like",
+      "ts": 1769485465830
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769485466714
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769485467843
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769485468843
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769485470429
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485472099
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485472109
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485472121
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485472131
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "view",
+      "ts": 1769485472143
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485480420
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485480432
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485480443
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485480454
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "view",
+      "ts": 1769485480462
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jhA6AtQuXJT_dJPb7QGGxQ",
+      "type": "like",
+      "ts": 1769485483763
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fePJUK1de30lz5CqUpbH3Q",
+      "type": "like",
+      "ts": 1769485488637
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pXUQKZkeMH5N85INDewyOQ",
+      "type": "like",
+      "ts": 1769485489885
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-RCx2jppfyf5denDmS2MF5A",
+      "type": "skip",
+      "ts": 1769485491069
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pm1SGfjnSDIDw-1W1XbCSQ",
+      "type": "skip",
+      "ts": 1769485492582
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "like",
+      "ts": 1769485493425
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "skip",
+      "ts": 1769485494153
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "like",
+      "ts": 1769485494872
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769485495536
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769485496154
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769485496728
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "like",
+      "ts": 1769485497276
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485499526
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485499537
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485499550
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485499558
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "view",
+      "ts": 1769485499571
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_2OXzcN2j108hfsNGpXxtQ",
+      "type": "like",
+      "ts": 1769485500961
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pXUQKZkeMH5N85INDewyOQ",
+      "type": "skip",
+      "ts": 1769485501568
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-rvQ1dbL0UOKmcQyMEgvO0g",
+      "type": "like",
+      "ts": 1769485502063
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Ewuh4AQEbjGMR0r8lVtrXw",
+      "type": "like",
+      "ts": 1769485502622
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-liKuAEMnapR0NDXIzo1Pig",
+      "type": "skip",
+      "ts": 1769485503109
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "skip",
+      "ts": 1769485503594
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "like",
+      "ts": 1769485504048
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "skip",
+      "ts": 1769485504450
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769485504918
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769485505397
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "like",
+      "ts": 1769485505856
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769485506325
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485508180
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485508186
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485508201
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485508210
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "view",
+      "ts": 1769485508224
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-RCx2jppfyf5denDmS2MF5A",
+      "type": "like",
+      "ts": 1769485512566
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pm1SGfjnSDIDw-1W1XbCSQ",
+      "type": "like",
+      "ts": 1769485513027
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fTPlPWt9G1Duk0jTCQ499A",
+      "type": "like",
+      "ts": 1769485513456
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-eszoOXoc2H-PNQIL0jpBZQ",
+      "type": "like",
+      "ts": 1769485513871
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-lo3xfeDBwjxo075pz-bCpA",
+      "type": "skip",
+      "ts": 1769485514325
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "like",
+      "ts": 1769485514742
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "skip",
+      "ts": 1769485515128
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "like",
+      "ts": 1769485515921
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "like",
+      "ts": 1769485516282
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "like",
+      "ts": 1769485516624
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "like",
+      "ts": 1769485516992
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769485517485
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485519398
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485519405
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485519418
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485519426
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "view",
+      "ts": 1769485519435
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-GcVnsWK6di8g--GHQ91CGA",
+      "type": "like",
+      "ts": 1769485520218
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_2OXzcN2j108hfsNGpXxtQ",
+      "type": "like",
+      "ts": 1769485520608
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-lo3xfeDBwjxo075pz-bCpA",
+      "type": "like",
+      "ts": 1769485520938
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Ewuh4AQEbjGMR0r8lVtrXw",
+      "type": "like",
+      "ts": 1769485521283
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-liKuAEMnapR0NDXIzo1Pig",
+      "type": "like",
+      "ts": 1769485521617
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "like",
+      "ts": 1769485521916
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "like",
+      "ts": 1769485522237
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "like",
+      "ts": 1769485522535
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "like",
+      "ts": 1769485522843
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "like",
+      "ts": 1769485523126
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "like",
+      "ts": 1769485523392
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "like",
+      "ts": 1769485523678
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485525100
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485525108
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485525118
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485525129
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "view",
+      "ts": 1769485525139
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pXUQKZkeMH5N85INDewyOQ",
+      "type": "like",
+      "ts": 1769485525913
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Ewuh4AQEbjGMR0r8lVtrXw",
+      "type": "like",
+      "ts": 1769485526246
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fTPlPWt9G1Duk0jTCQ499A",
+      "type": "like",
+      "ts": 1769485526534
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-RCx2jppfyf5denDmS2MF5A",
+      "type": "like",
+      "ts": 1769485526847
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-BEkE_VxaTdsOKboxw708Bg",
+      "type": "like",
+      "ts": 1769485527381
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "like",
+      "ts": 1769485527761
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "like",
+      "ts": 1769485528069
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "like",
+      "ts": 1769485528398
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "like",
+      "ts": 1769485528707
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "like",
+      "ts": 1769485529004
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "like",
+      "ts": 1769485529286
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "like",
+      "ts": 1769485529614
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485531127
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485531137
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485531147
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485531157
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "view",
+      "ts": 1769485531165
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-RCx2jppfyf5denDmS2MF5A",
+      "type": "like",
+      "ts": 1769485531968
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fePJUK1de30lz5CqUpbH3Q",
+      "type": "like",
+      "ts": 1769485532268
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jhA6AtQuXJT_dJPb7QGGxQ",
+      "type": "skip",
+      "ts": 1769485536049
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-liKuAEMnapR0NDXIzo1Pig",
+      "type": "skip",
+      "ts": 1769485537162
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Ewuh4AQEbjGMR0r8lVtrXw",
+      "type": "skip",
+      "ts": 1769485537478
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "skip",
+      "ts": 1769485537792
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "skip",
+      "ts": 1769485538097
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "skip",
+      "ts": 1769485538377
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769485538692
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769485538971
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769485539257
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769485539552
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485541740
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485541749
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485541760
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485541768
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "view",
+      "ts": 1769485541777
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-eszoOXoc2H-PNQIL0jpBZQ",
+      "type": "skip",
+      "ts": 1769485542234
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-RCx2jppfyf5denDmS2MF5A",
+      "type": "skip",
+      "ts": 1769485542617
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Ewuh4AQEbjGMR0r8lVtrXw",
+      "type": "skip",
+      "ts": 1769485543157
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-liKuAEMnapR0NDXIzo1Pig",
+      "type": "skip",
+      "ts": 1769485543491
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jhA6AtQuXJT_dJPb7QGGxQ",
+      "type": "skip",
+      "ts": 1769485543811
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "skip",
+      "ts": 1769485544253
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "skip",
+      "ts": 1769485544653
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "skip",
+      "ts": 1769485545027
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769485545388
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769485545704
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769485546011
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769485546317
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485547714
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485547721
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485547735
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485547744
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "view",
+      "ts": 1769485547753
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-eszoOXoc2H-PNQIL0jpBZQ",
+      "type": "skip",
+      "ts": 1769485548377
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_2OXzcN2j108hfsNGpXxtQ",
+      "type": "skip",
+      "ts": 1769485548753
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pXUQKZkeMH5N85INDewyOQ",
+      "type": "skip",
+      "ts": 1769485549098
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-lo3xfeDBwjxo075pz-bCpA",
+      "type": "skip",
+      "ts": 1769485549421
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-liKuAEMnapR0NDXIzo1Pig",
+      "type": "skip",
+      "ts": 1769485549722
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "skip",
+      "ts": 1769485550054
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "skip",
+      "ts": 1769485550479
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "skip",
+      "ts": 1769485550851
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769485551167
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769485551505
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769485551842
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769485552164
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485553937
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485553946
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485553958
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485553969
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "view",
+      "ts": 1769485553985
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485748091
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485748098
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "view",
+      "ts": 1769485748106
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485748114
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485748125
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485748384
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485748392
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485748400
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485748412
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "view",
+      "ts": 1769485748421
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-rvQ1dbL0UOKmcQyMEgvO0g",
+      "type": "skip",
+      "ts": 1769485852877
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-liKuAEMnapR0NDXIzo1Pig",
+      "type": "skip",
+      "ts": 1769485860585
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_2OXzcN2j108hfsNGpXxtQ",
+      "type": "like",
+      "ts": 1769485861180
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fePJUK1de30lz5CqUpbH3Q",
+      "type": "skip",
+      "ts": 1769485861829
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pm1SGfjnSDIDw-1W1XbCSQ",
+      "type": "skip",
+      "ts": 1769485862697
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "skip",
+      "ts": 1769485863084
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "like",
+      "ts": 1769485863540
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "like",
+      "ts": 1769485864071
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "like",
+      "ts": 1769485864597
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769485866499
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769485867040
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-breakfast-burrito",
+      "type": "view",
+      "ts": 1769485897577
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-fried-rice",
+      "type": "view",
+      "ts": 1769485897591
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pizza-bagels",
+      "type": "view",
+      "ts": 1769485897605
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-curry",
+      "type": "view",
+      "ts": 1769485897621
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pasta-carbonara",
+      "type": "view",
+      "ts": 1769485897633
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-nachos",
+      "type": "skip",
+      "ts": 1769485899376
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-mac-cheese",
+      "type": "like",
+      "ts": 1769485901125
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pasta-carbonara",
+      "type": "skip",
+      "ts": 1769485901689
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-curry",
+      "type": "skip",
+      "ts": 1769485902095
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pizza-bagels",
+      "type": "skip",
+      "ts": 1769485902516
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-fried-rice",
+      "type": "skip",
+      "ts": 1769485902918
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-breakfast-burrito",
+      "type": "skip",
+      "ts": 1769485903318
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-smoothie-bowl",
+      "type": "view",
+      "ts": 1769485905347
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-greek-yogurt",
+      "type": "view",
+      "ts": 1769485905360
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769485905374
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-caprese-salad",
+      "type": "view",
+      "ts": 1769485905385
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769485905397
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-burrito-bowl",
+      "type": "like",
+      "ts": 1769485906502
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "like",
+      "ts": 1769485906892
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "like",
+      "ts": 1769485907264
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "like",
+      "ts": 1769485907655
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-toast",
+      "type": "skip",
+      "ts": 1769485908058
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "skip",
+      "ts": 1769485908439
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-poke-bowl",
+      "type": "skip",
+      "ts": 1769485908795
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "skip",
+      "ts": 1769485909163
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-caprese-salad",
+      "type": "skip",
+      "ts": 1769485909607
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "like",
+      "ts": 1769485909965
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-greek-yogurt",
+      "type": "skip",
+      "ts": 1769485910377
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-smoothie-bowl",
+      "type": "skip",
+      "ts": 1769485910762
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769485911644
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769485911653
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "view",
+      "ts": 1769485911666
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769485911679
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "view",
+      "ts": 1769485911694
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-bibimbap",
+      "type": "like",
+      "ts": 1769485912592
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-burrito-bowl",
+      "type": "skip",
+      "ts": 1769485913001
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485915288
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485915297
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485915309
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485915322
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pXUQKZkeMH5N85INDewyOQ",
+      "type": "view",
+      "ts": 1769485915340
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485915362
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485915373
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485915401
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485915412
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_2OXzcN2j108hfsNGpXxtQ",
+      "type": "view",
+      "ts": 1769485915423
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485915480
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485915490
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485915498
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485915506
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_2OXzcN2j108hfsNGpXxtQ",
+      "type": "view",
+      "ts": 1769485915514
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fePJUK1de30lz5CqUpbH3Q",
+      "type": "like",
+      "ts": 1769485917302
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-liKuAEMnapR0NDXIzo1Pig",
+      "type": "skip",
+      "ts": 1769485918399
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-lo3xfeDBwjxo075pz-bCpA",
+      "type": "skip",
+      "ts": 1769485918730
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pm1SGfjnSDIDw-1W1XbCSQ",
+      "type": "skip",
+      "ts": 1769485919092
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jhA6AtQuXJT_dJPb7QGGxQ",
+      "type": "skip",
+      "ts": 1769485919440
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-rvQ1dbL0UOKmcQyMEgvO0g",
+      "type": "skip",
+      "ts": 1769485919773
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-RCx2jppfyf5denDmS2MF5A",
+      "type": "like",
+      "ts": 1769485920133
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_2OXzcN2j108hfsNGpXxtQ",
+      "type": "like",
+      "ts": 1769485920475
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769485920955
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "like",
+      "ts": 1769485921364
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769485921960
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769485922311
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485925682
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485925690
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485925699
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485925714
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-rvQ1dbL0UOKmcQyMEgvO0g",
+      "type": "view",
+      "ts": 1769485925729
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pm1SGfjnSDIDw-1W1XbCSQ",
+      "type": "skip",
+      "ts": 1769485926729
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jhA6AtQuXJT_dJPb7QGGxQ",
+      "type": "skip",
+      "ts": 1769485927071
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-lo3xfeDBwjxo075pz-bCpA",
+      "type": "skip",
+      "ts": 1769485927391
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fePJUK1de30lz5CqUpbH3Q",
+      "type": "skip",
+      "ts": 1769485927692
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fTPlPWt9G1Duk0jTCQ499A",
+      "type": "skip",
+      "ts": 1769485927966
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-RCx2jppfyf5denDmS2MF5A",
+      "type": "like",
+      "ts": 1769485928338
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-GcVnsWK6di8g--GHQ91CGA",
+      "type": "skip",
+      "ts": 1769485928673
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-rvQ1dbL0UOKmcQyMEgvO0g",
+      "type": "skip",
+      "ts": 1769485929015
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769485929338
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769485929636
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769485929987
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "like",
+      "ts": 1769485930325
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769485931778
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769485931785
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769485931796
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769485931807
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jhA6AtQuXJT_dJPb7QGGxQ",
+      "type": "view",
+      "ts": 1769485931815
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Ewuh4AQEbjGMR0r8lVtrXw",
+      "type": "skip",
+      "ts": 1769485933530
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-RCx2jppfyf5denDmS2MF5A",
+      "type": "skip",
+      "ts": 1769485933859
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769486050969
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "view",
+      "ts": 1769486050982
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "view",
+      "ts": 1769486050994
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769486051012
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769486051056
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769486051071
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769486051085
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "view",
+      "ts": 1769486051098
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "view",
+      "ts": 1769486051121
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769486051133
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769486051577
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769486051588
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769486051600
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769486051615
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jhA6AtQuXJT_dJPb7QGGxQ",
+      "type": "view",
+      "ts": 1769486051635
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769486051948
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769486051959
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769486051970
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769486051982
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fTPlPWt9G1Duk0jTCQ499A",
+      "type": "view",
+      "ts": 1769486051992
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jhA6AtQuXJT_dJPb7QGGxQ",
+      "type": "skip",
+      "ts": 1769486053212
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fePJUK1de30lz5CqUpbH3Q",
+      "type": "skip",
+      "ts": 1769486054195
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pXUQKZkeMH5N85INDewyOQ",
+      "type": "skip",
+      "ts": 1769486054587
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-eszoOXoc2H-PNQIL0jpBZQ",
+      "type": "skip",
+      "ts": 1769486054907
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Ewuh4AQEbjGMR0r8lVtrXw",
+      "type": "skip",
+      "ts": 1769486055197
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-BEkE_VxaTdsOKboxw708Bg",
+      "type": "skip",
+      "ts": 1769486055498
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_2OXzcN2j108hfsNGpXxtQ",
+      "type": "skip",
+      "ts": 1769486055808
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fTPlPWt9G1Duk0jTCQ499A",
+      "type": "skip",
+      "ts": 1769486056423
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769486057118
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769486057587
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769486057995
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769486058346
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769486062201
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769486062211
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769486062224
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769486062234
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jhA6AtQuXJT_dJPb7QGGxQ",
+      "type": "view",
+      "ts": 1769486062243
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-GcVnsWK6di8g--GHQ91CGA",
+      "type": "skip",
+      "ts": 1769486063007
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-rvQ1dbL0UOKmcQyMEgvO0g",
+      "type": "skip",
+      "ts": 1769486063415
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fePJUK1de30lz5CqUpbH3Q",
+      "type": "skip",
+      "ts": 1769486063882
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "skip",
+      "ts": 1769486064163
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-lo3xfeDBwjxo075pz-bCpA",
+      "type": "skip",
+      "ts": 1769486064466
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Ewuh4AQEbjGMR0r8lVtrXw",
+      "type": "skip",
+      "ts": 1769486064716
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-eszoOXoc2H-PNQIL0jpBZQ",
+      "type": "skip",
+      "ts": 1769486065053
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jhA6AtQuXJT_dJPb7QGGxQ",
+      "type": "skip",
+      "ts": 1769486065334
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769486065610
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769486065927
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769486066189
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769486066469
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769486067778
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769486067786
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769486067799
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769486067808
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-GcVnsWK6di8g--GHQ91CGA",
+      "type": "view",
+      "ts": 1769486067818
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fePJUK1de30lz5CqUpbH3Q",
+      "type": "skip",
+      "ts": 1769486069012
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pm1SGfjnSDIDw-1W1XbCSQ",
+      "type": "skip",
+      "ts": 1769486069348
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-RCx2jppfyf5denDmS2MF5A",
+      "type": "skip",
+      "ts": 1769486069654
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-liKuAEMnapR0NDXIzo1Pig",
+      "type": "skip",
+      "ts": 1769486069924
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pXUQKZkeMH5N85INDewyOQ",
+      "type": "skip",
+      "ts": 1769486070227
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-eszoOXoc2H-PNQIL0jpBZQ",
+      "type": "skip",
+      "ts": 1769486070497
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_2OXzcN2j108hfsNGpXxtQ",
+      "type": "skip",
+      "ts": 1769486070765
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-GcVnsWK6di8g--GHQ91CGA",
+      "type": "skip",
+      "ts": 1769486071029
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769486071331
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769486071616
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769486071895
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769486072213
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769486074486
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769486074494
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769486074508
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769486074518
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-eszoOXoc2H-PNQIL0jpBZQ",
+      "type": "view",
+      "ts": 1769486074530
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-dNlyo5xzpppmiU_y_SFyPg",
+      "type": "skip",
+      "ts": 1769486075767
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-rvQ1dbL0UOKmcQyMEgvO0g",
+      "type": "skip",
+      "ts": 1769486076373
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-smoothie-bowl",
+      "type": "view",
+      "ts": 1769486085350
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-poke-bowl",
+      "type": "view",
+      "ts": 1769486085362
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-greek-yogurt",
+      "type": "view",
+      "ts": 1769486085378
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769486085391
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-caprese-salad",
+      "type": "view",
+      "ts": 1769486085401
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-breakfast-burrito",
+      "type": "like",
+      "ts": 1769486086793
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-quesadilla",
+      "type": "skip",
+      "ts": 1769486087382
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769548039343
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "view",
+      "ts": 1769548039358
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769548039371
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "view",
+      "ts": 1769548039391
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769548039404
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769548039435
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769548039447
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "view",
+      "ts": 1769548039459
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "view",
+      "ts": 1769548039470
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769548039480
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--h1okTHLjqeKn-L7Tur3GA",
+      "type": "view",
+      "ts": 1769548040414
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-QzJxZ67PVrqy6Z_5gKfxyw",
+      "type": "view",
+      "ts": 1769548040420
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-inc9BFd2sjzgWjdg5d-k0A",
+      "type": "view",
+      "ts": 1769548040429
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769548040439
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-evlKzYToWhXZRurbN1HUXw",
+      "type": "view",
+      "ts": 1769548040453
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-QzJxZ67PVrqy6Z_5gKfxyw",
+      "type": "view",
+      "ts": 1769548040494
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "view",
+      "ts": 1769548040507
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769548040523
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Kk0Ak5atG6Ri7olpkqmZJg",
+      "type": "view",
+      "ts": 1769548040533
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-inc9BFd2sjzgWjdg5d-k0A",
+      "type": "view",
+      "ts": 1769548040543
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-eszoOXoc2H-PNQIL0jpBZQ",
+      "type": "skip",
+      "ts": 1769548042541
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "skip",
+      "ts": 1769548045166
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-r8gJKKkr5BrRFk0aahM8kw",
+      "type": "skip",
+      "ts": 1769548046740
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "like",
+      "ts": 1769548047402
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_QdDPfAoJg5k3_Y6d-Rd5Q",
+      "type": "skip",
+      "ts": 1769548047828
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--h1okTHLjqeKn-L7Tur3GA",
+      "type": "skip",
+      "ts": 1769548048277
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-evlKzYToWhXZRurbN1HUXw",
+      "type": "like",
+      "ts": 1769548048983
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-inc9BFd2sjzgWjdg5d-k0A",
+      "type": "like",
+      "ts": 1769548049616
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Kk0Ak5atG6Ri7olpkqmZJg",
+      "type": "skip",
+      "ts": 1769548049992
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769548050536
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "like",
+      "ts": 1769548051480
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-QzJxZ67PVrqy6Z_5gKfxyw",
+      "type": "skip",
+      "ts": 1769548051913
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Kk0Ak5atG6Ri7olpkqmZJg",
+      "type": "view",
+      "ts": 1769548055756
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_QdDPfAoJg5k3_Y6d-Rd5Q",
+      "type": "view",
+      "ts": 1769548055765
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-evlKzYToWhXZRurbN1HUXw",
+      "type": "view",
+      "ts": 1769548055779
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-inc9BFd2sjzgWjdg5d-k0A",
+      "type": "view",
+      "ts": 1769548055787
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769548055796
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-FxXL4MXQoS8gKf3sy9J8Tg",
+      "type": "skip",
+      "ts": 1769548444433
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fTPlPWt9G1Duk0jTCQ499A",
+      "type": "skip",
+      "ts": 1769548444948
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-r8gJKKkr5BrRFk0aahM8kw",
+      "type": "skip",
+      "ts": 1769548445501
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-QzJxZ67PVrqy6Z_5gKfxyw",
+      "type": "skip",
+      "ts": 1769548445904
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769548446231
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769548446547
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--h1okTHLjqeKn-L7Tur3GA",
+      "type": "skip",
+      "ts": 1769548446866
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769548447193
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-inc9BFd2sjzgWjdg5d-k0A",
+      "type": "skip",
+      "ts": 1769548447475
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-evlKzYToWhXZRurbN1HUXw",
+      "type": "skip",
+      "ts": 1769548447806
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_QdDPfAoJg5k3_Y6d-Rd5Q",
+      "type": "skip",
+      "ts": 1769548448131
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Kk0Ak5atG6Ri7olpkqmZJg",
+      "type": "skip",
+      "ts": 1769548448412
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--h1okTHLjqeKn-L7Tur3GA",
+      "type": "view",
+      "ts": 1769548450858
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769548450866
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-QzJxZ67PVrqy6Z_5gKfxyw",
+      "type": "view",
+      "ts": 1769548450878
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_QdDPfAoJg5k3_Y6d-Rd5Q",
+      "type": "view",
+      "ts": 1769548450888
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "view",
+      "ts": 1769548450898
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-GcVnsWK6di8g--GHQ91CGA",
+      "type": "skip",
+      "ts": 1769548451513
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pXUQKZkeMH5N85INDewyOQ",
+      "type": "skip",
+      "ts": 1769548451846
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-r8gJKKkr5BrRFk0aahM8kw",
+      "type": "skip",
+      "ts": 1769548452128
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Kk0Ak5atG6Ri7olpkqmZJg",
+      "type": "skip",
+      "ts": 1769548452405
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-jTyfj3e8PIkc4KTVh3sAqw",
+      "type": "skip",
+      "ts": 1769548452679
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-evlKzYToWhXZRurbN1HUXw",
+      "type": "skip",
+      "ts": 1769548452982
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-inc9BFd2sjzgWjdg5d-k0A",
+      "type": "skip",
+      "ts": 1769548453248
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bCFB76uhh3gAMIaw0-bVEg",
+      "type": "skip",
+      "ts": 1769548453524
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-_QdDPfAoJg5k3_Y6d-Rd5Q",
+      "type": "skip",
+      "ts": 1769548453787
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-QzJxZ67PVrqy6Z_5gKfxyw",
+      "type": "skip",
+      "ts": 1769548454077
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "skip",
+      "ts": 1769548454337
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--h1okTHLjqeKn-L7Tur3GA",
+      "type": "skip",
+      "ts": 1769548454617
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Kk0Ak5atG6Ri7olpkqmZJg",
+      "type": "view",
+      "ts": 1769548455983
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-inc9BFd2sjzgWjdg5d-k0A",
+      "type": "view",
+      "ts": 1769548455991
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--h1okTHLjqeKn-L7Tur3GA",
+      "type": "view",
+      "ts": 1769548456011
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-evlKzYToWhXZRurbN1HUXw",
+      "type": "view",
+      "ts": 1769548456024
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-UyQiOlHYL6AjMrr_Q8ty1Q",
+      "type": "view",
+      "ts": 1769548456047
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769577520147
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "view",
+      "ts": 1769577520167
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769577520181
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "view",
+      "ts": 1769577520195
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769577520228
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769577520242
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "view",
+      "ts": 1769577520256
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769577520270
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "view",
+      "ts": 1769577520295
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769577520309
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769577521072
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769577521081
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-4J3_pIWOCuq7D1tJKD8jkw",
+      "type": "view",
+      "ts": 1769577521093
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-86Hicsz5D0Tr9SAGSt9asQ",
+      "type": "view",
+      "ts": 1769577521109
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-GcVnsWK6di8g--GHQ91CGA",
+      "type": "view",
+      "ts": 1769577521132
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769577521162
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769577521175
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Zoac0hkGRzK1tsxqj3Pe6Q",
+      "type": "view",
+      "ts": 1769577521191
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pm1SGfjnSDIDw-1W1XbCSQ",
+      "type": "view",
+      "ts": 1769577521203
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-86Hicsz5D0Tr9SAGSt9asQ",
+      "type": "view",
+      "ts": 1769577521214
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769578607362
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769578607382
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "view",
+      "ts": 1769578607399
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "view",
+      "ts": 1769578607415
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769578607431
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578610508
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "view",
+      "ts": 1769578610521
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769578610538
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "view",
+      "ts": 1769578610556
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578610597
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578610649
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769578610662
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "view",
+      "ts": 1769578610680
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578610696
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "view",
+      "ts": 1769578610712
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578610894
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769578610906
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578610919
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "view",
+      "ts": 1769578610931
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "view",
+      "ts": 1769578610941
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pm1SGfjnSDIDw-1W1XbCSQ",
+      "type": "skip",
+      "ts": 1769578669310
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-LSrOeoP80WEC3MWfvyTi4w",
+      "type": "like",
+      "ts": 1769578672495
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8d3gXfkt3DE81qRxranyUA",
+      "type": "like",
+      "ts": 1769578720326
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-e4K52jjPwvlZtLXYK5tWhA",
+      "type": "skip",
+      "ts": 1769578726170
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-0FvJ3zIMK1wigtyR5nb81A",
+      "type": "skip",
+      "ts": 1769578726470
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Ewuh4AQEbjGMR0r8lVtrXw",
+      "type": "like",
+      "ts": 1769578728303
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--kOfaABPdKtNtHWzUXi0CQ",
+      "type": "skip",
+      "ts": 1769578728720
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "like",
+      "ts": 1769578729045
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "like",
+      "ts": 1769578729213
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "like",
+      "ts": 1769578729393
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "like",
+      "ts": 1769578729754
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "skip",
+      "ts": 1769578730039
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "view",
+      "ts": 1769578744392
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769578744408
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769578744430
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "view",
+      "ts": 1769578744446
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769578744485
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "view",
+      "ts": 1769578744501
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769578744514
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769578744529
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "view",
+      "ts": 1769578744541
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769578744562
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "view",
+      "ts": 1769578745162
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769578745175
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578745185
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "view",
+      "ts": 1769578745197
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578745208
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578745245
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "view",
+      "ts": 1769578745254
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769578745273
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578745285
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "view",
+      "ts": 1769578745297
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-iEEGpyuUgjdppSfaKWvgfQ",
+      "type": "skip",
+      "ts": 1769578746714
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-e4K52jjPwvlZtLXYK5tWhA",
+      "type": "skip",
+      "ts": 1769578747101
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-4J3_pIWOCuq7D1tJKD8jkw",
+      "type": "like",
+      "ts": 1769578747653
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--kOfaABPdKtNtHWzUXi0CQ",
+      "type": "skip",
+      "ts": 1769578748057
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8d3gXfkt3DE81qRxranyUA",
+      "type": "skip",
+      "ts": 1769578748483
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-gvk0vypjJSwZIeL2ybbolA",
+      "type": "like",
+      "ts": 1769578748923
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "like",
+      "ts": 1769578749300
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "like",
+      "ts": 1769578749645
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "skip",
+      "ts": 1769578750007
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769578750426
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "skip",
+      "ts": 1769578750803
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "like",
+      "ts": 1769578751167
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "view",
+      "ts": 1769578752714
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769578752731
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "view",
+      "ts": 1769578752746
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769578752762
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769578752777
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-stir-fry",
+      "type": "view",
+      "ts": 1769578752810
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-pho",
+      "type": "view",
+      "ts": 1769578752822
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-oatmeal",
+      "type": "view",
+      "ts": 1769578752835
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-chicken-wrap",
+      "type": "view",
+      "ts": 1769578752847
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-panini",
+      "type": "view",
+      "ts": 1769578752860
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578753420
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769578753428
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "view",
+      "ts": 1769578753438
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578753449
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "view",
+      "ts": 1769578753457
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "view",
+      "ts": 1769578753489
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "view",
+      "ts": 1769578753499
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578753512
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769578753532
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578753541
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-smoothie-bowl",
+      "type": "view",
+      "ts": 1769578820113
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-greek-yogurt",
+      "type": "view",
+      "ts": 1769578820134
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-caprese-salad",
+      "type": "view",
+      "ts": 1769578820156
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-salad",
+      "type": "view",
+      "ts": 1769578820173
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "athome-poke-bowl",
+      "type": "view",
+      "ts": 1769578820193
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578849317
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578849330
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "view",
+      "ts": 1769578849342
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-9uebDfWMT10Zl_aGi8MI1g",
+      "type": "view",
+      "ts": 1769578849354
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578849388
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578849400
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-9uebDfWMT10Zl_aGi8MI1g",
+      "type": "view",
+      "ts": 1769578849410
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "view",
+      "ts": 1769578849429
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578849454
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578849467
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "view",
+      "ts": 1769578849480
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-9uebDfWMT10Zl_aGi8MI1g",
+      "type": "view",
+      "ts": 1769578849501
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-9uebDfWMT10Zl_aGi8MI1g",
+      "type": "skip",
+      "ts": 1769578913246
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "like",
+      "ts": 1769578914173
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "skip",
+      "ts": 1769578914671
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "like",
+      "ts": 1769578915052
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578920684
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "view",
+      "ts": 1769578920695
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578920705
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-9uebDfWMT10Zl_aGi8MI1g",
+      "type": "view",
+      "ts": 1769578920715
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-9uebDfWMT10Zl_aGi8MI1g",
+      "type": "skip",
+      "ts": 1769578921747
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "like",
+      "ts": 1769578922109
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "skip",
+      "ts": 1769578922417
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "skip",
+      "ts": 1769578922718
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578924115
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578924125
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-9uebDfWMT10Zl_aGi8MI1g",
+      "type": "view",
+      "ts": 1769578924139
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "view",
+      "ts": 1769578924153
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-wnKQJZxXMjlKgMwEAdyBTQ",
+      "type": "like",
+      "ts": 1769578924980
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-9uebDfWMT10Zl_aGi8MI1g",
+      "type": "like",
+      "ts": 1769578925306
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "like",
+      "ts": 1769578925605
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "skip",
+      "ts": 1769578925922
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "view",
+      "ts": 1769578943423
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578943434
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "view",
+      "ts": 1769578943449
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769578943462
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578943472
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-0FvJ3zIMK1wigtyR5nb81A",
+      "type": "like",
+      "ts": 1769578959545
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Z71v1muq76Mb3gfbYPMr8w",
+      "type": "skip",
+      "ts": 1769578960624
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pm1SGfjnSDIDw-1W1XbCSQ",
+      "type": "like",
+      "ts": 1769578961104
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Ewuh4AQEbjGMR0r8lVtrXw",
+      "type": "like",
+      "ts": 1769578961478
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-4J3_pIWOCuq7D1tJKD8jkw",
+      "type": "like",
+      "ts": 1769578961792
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pXUQKZkeMH5N85INDewyOQ",
+      "type": "skip",
+      "ts": 1769578962191
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp--kOfaABPdKtNtHWzUXi0CQ",
+      "type": "skip",
+      "ts": 1769578962556
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "skip",
+      "ts": 1769578962870
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "skip",
+      "ts": 1769578963224
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "like",
+      "ts": 1769578963593
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "like",
+      "ts": 1769578963960
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "like",
+      "ts": 1769578964299
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-t5sBwKajmMpwF3HERVGHBA",
+      "type": "view",
+      "ts": 1769578968592
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "view",
+      "ts": 1769578968603
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "view",
+      "ts": 1769578968621
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "view",
+      "ts": 1769578968651
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "view",
+      "ts": 1769578968685
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-fePJUK1de30lz5CqUpbH3Q",
+      "type": "skip",
+      "ts": 1769578969315
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-RCx2jppfyf5denDmS2MF5A",
+      "type": "skip",
+      "ts": 1769578969860
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pXUQKZkeMH5N85INDewyOQ",
+      "type": "like",
+      "ts": 1769578970323
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-pm1SGfjnSDIDw-1W1XbCSQ",
+      "type": "skip",
+      "ts": 1769578970730
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-iEEGpyuUgjdppSfaKWvgfQ",
+      "type": "skip",
+      "ts": 1769578971151
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Ewuh4AQEbjGMR0r8lVtrXw",
+      "type": "skip",
+      "ts": 1769578971564
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-Md-hp4suYQYz8sOcM8iQUw",
+      "type": "skip",
+      "ts": 1769578971920
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-HjVWUS7aD7i5ehq4pGCk2g",
+      "type": "like",
+      "ts": 1769578972297
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-bhNBmYIZppxfIw0pUnEtTw",
+      "type": "skip",
+      "ts": 1769578972691
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-8bYPc0rN7XEJtyGoN-I6Lg",
+      "type": "skip",
+      "ts": 1769578973088
+    },
+    {
+      "sessionId": "c0913b1b-6f81-466a-81e7-7cd595154145",
+      "foodId": "yelp-esUqa0VrYZoKlAr0RpFtYQ",
+      "type": "like",
+      "ts": 1769578973592
+    }
+  ]
+}
